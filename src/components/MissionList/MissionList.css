@@ -1,0 +1,37 @@
+.mission-list {
+  width: 400px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.mission-list h2 {
+  margin-top: 0;
+}
+
+.mission {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.mission:last-child {
+  border-bottom: none;
+}
+
+.mission h3 {
+  margin: 0 0 10px;
+}
+
+.mission p {
+  margin: 6px 0;
+}
+
+.mission button {
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+.mission button:disabled {
+  cursor: not-allowed;
+}

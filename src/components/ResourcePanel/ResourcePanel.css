@@ -1,0 +1,30 @@
+.resource-panel {
+  width: 400px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.resource-panel h2 {
+  margin-top: 0;
+}
+
+.resource {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.resource:last-child {
+  border-bottom: none;
+}
+
+.resource h3 {
+  margin: 0 0 10px;
+}
+
+.resource button {
+  margin-right: 8px;
+  padding: 7px 12px;
+  cursor: pointer;
+}

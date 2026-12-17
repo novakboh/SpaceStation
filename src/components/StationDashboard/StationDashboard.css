@@ -1,0 +1,17 @@
+.station-dashboard {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+}
+
+.station-dashboard h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.dashboard-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}

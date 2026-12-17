@@ -1,0 +1,42 @@
+.crew-list {
+  width: 400px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.crew-list h2 {
+  margin-top: 0;
+}
+
+.crew-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.crew-form input,
+.crew-form button {
+  padding: 8px;
+}
+
+.crew-member {
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.crew-member h3 {
+  margin: 0 0 8px;
+}
+
+.crew-member p {
+  margin: 5px 0;
+}
+
+.crew-member button {
+  margin: 5px 5px 5px 0;
+  padding: 7px;
+  cursor: pointer;
+}
