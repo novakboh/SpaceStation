@@ -1,18 +1,20 @@
 .resource-panel {
   width: 400px;
   padding: 20px;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-family: Arial, sans-serif;
+  border: 1px solid #60418c;
+  border-radius: 10px;
+  background: rgba(23, 21, 43, 0.94);
+  box-shadow: 0 0 15px rgba(112, 65, 184, 0.12);
 }
 
 .resource-panel h2 {
   margin-top: 0;
+  color: #c9a8ff;
 }
 
 .resource {
-  padding: 10px 0;
-  border-bottom: 1px solid #ddd;
+  padding: 12px 0;
+  border-bottom: 1px solid #39304f;
 }
 
 .resource:last-child {
@@ -21,10 +23,5 @@
 
 .resource h3 {
   margin: 0 0 10px;
-}
-
-.resource button {
-  margin-right: 8px;
-  padding: 7px 12px;
-  cursor: pointer;
+  color: #e5d8ff;
 }

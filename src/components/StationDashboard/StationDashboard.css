@@ -4,8 +4,10 @@
 }
 
 .station-dashboard h1 {
+  margin-bottom: 30px;
   text-align: center;
-  margin-bottom: 25px;
+  color: #c9a8ff;
+  text-shadow: 0 0 15px rgba(169, 112, 255, 0.5);
 }
 
 .dashboard-content {
